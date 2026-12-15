@@ -1,4 +1,4 @@
-<h2 align="center">Hi 👋, I'm Bhuvanesh M</h2>
+<h1 align="center">Hi 👋, I'm Bhuvanesh M</h1>
 
 
 🔭 Building personal software projects & sharpening problem-solving skills<br>
